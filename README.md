@@ -1,3 +1,15 @@
+# Guia de Referência e Exemplos — Linguagem LSP (Senior Sistemas)
+
+![ERP](https://img.shields.io/badge/ERP-Senior%20Sistemas-007A5E?style=flat-square)
+![LSP](https://img.shields.io/badge/Linguagem-LSP-1F6FEB?style=flat-square)
+![Exemplos](https://img.shields.io/badge/Exemplos-17%20arquivos%20.lsp-555555?style=flat-square)
+
+Repositório de consulta rápida ("cola") que mantenho para o trabalho diário com customizações e regras no ecossistema **Senior Sistemas (LSP — Linguagem Sênior de Programação)**.
+
+Além da referência completa de sintaxe, operadores, cursores SQL, funções e variáveis de sistema abaixo, a pasta [`exemplos/`](exemplos/) reúne **17 scripts `.lsp`** práticos (recursividade, Fibonacci, Torre de Hanói, ordenação, cálculos básicos e lógica estruturada).
+
+---
+
 # Documentação da Linguagem LSP - Linguagem Sênior de Programação
 
 Senior Sistemas
